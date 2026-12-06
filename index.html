@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RITA FASHION NEWS</title>
+    <link rel="stylesheet" href="./assets/style/main.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>RITA FASHION <span>NEWS</span></h1>
+    <p>Style • Élégance • Confiance</p>
+
+    <input type="search" id="search"
+           placeholder="Rechercher un accessoire...">
+
+    <button onclick="showCart()">
+        🛒 Mon panier (<span id="cart-count">0</span>)
+    </button>
+</header>
+
+<nav>
+    <a href="#">Accueil</a>
+    <a href="#homme">Homme</a>
+    <a href="#femme">Femme</a>
+    <a href="#panier">Mon panier</a>
+</nav>
+
+<section class="hero">
+    <h2>MODE & ÉLÉGANCE POUR TOUS !</h2>
+    <p>Découvrez notre collection d'accessoires tendance.</p>
+    <a href="#homme">Découvrir nos produits</a>
+</section>
+
+<main>
+
+<section class="products" id="homme">
+    <h2>ACCESSOIRES POUR HOMME</h2>
+
+    <div class="product-list">
+
+        <article class="product-card">
+            <img src="images/montre-homme.jpg" alt="Montre homme">
+            <h3>Montre élégante</h3>
+            <p>12 000 FCFA</p>
+            <button onclick="addToCart('Montre élégante',12000)">
+                Ajouter au panier
+            </button>
+        </article>
+
+        <article class="product-card">
+            <img src="images/lunettes-homme.jpg" alt="Lunettes homme">
+            <h3>Lunettes de soleil</h3>
+            <p>7 500 FCFA</p>
+            <button onclick="addToCart('Lunettes de soleil',7500)">
+                Ajouter au panier
+            </button>
+        </article>
+
+        <article class="product-card">
+            <img src="images/portefeuille.jpg" alt="Portefeuille">
+            <h3>Portefeuille homme</h3>
+            <p>5 000 FCFA</p>
+            <button onclick="addToCart('Portefeuille homme',5000)">
+                Ajouter au panier
+            </button>
+        </article>
+
+    </div>
+</section>
+
+<section class="products" id="femme">
+    <h2>ACCESSOIRES POUR FEMME</h2>
+
+    <div class="product-list">
+
+        <article class="product-card">
+            <img src="images/sac-femme.jpg" alt="Sac femme">
+            <h3>Sac à main</h3>
+            <p>15 000 FCFA</p>
+            <button onclick="addToCart('Sac à main',15000)">
+                Ajouter au panier
+            </button>
+        </article>
+
+        <article class="product-card">
+            <img src="images/bijoux.jpg" alt="Bijoux">
+            <h3>Bijoux élégants</h3>
+            <p>6 000 FCFA</p>
+            <button onclick="addToCart('Bijoux élégants',6000)">
+                Ajouter au panier
+            </button>
+        </article>
+
+        <article class="product-card">
+            <img src="images/montre-femme.jpg" alt="Montre femme">
+            <h3>Montre femme</h3>
+            <p>10 000 FCFA</p>
+            <button onclick="addToCart('Montre femme',10000)">
+                Ajouter au panier
+            </button>
+        </article>
+
+    </div>
+</section>
+
+<!-- PANIER -->
+<section class="cart" id="panier">
+    <h2>🛒 MON PANIER</h2>
+
+    <div id="cart-items">
+        Votre panier est vide.
+    </div>
+
+    <h3>Total : <span id="total">0</span> FCFA</h3>
+
+    <button onclick="checkout()" class="order-button">
+        Commander sur WhatsApp
+    </button>
+</section>
+
+</main>
+
+<footer>
+    <h2>RITA FASHION NEWS</h2>
+    <p>Mode & Élégance pour Tous !</p>
+    <p>© 2026 - Tous droits réservés.</p>
+</footer>
+
+<script src="./assets/scrypt/main.js"></script>
+</body>
+</html>
